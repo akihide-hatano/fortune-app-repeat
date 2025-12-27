@@ -26,7 +26,7 @@ public class Fortune {
         return luckyColor;
     }
 
-    public String getLuclyItem(){
+    public String getLuckyItem(){
         return luckyItem;
     }
 
